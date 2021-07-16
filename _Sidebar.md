@@ -1,3 +1,3 @@
 * [Home](Home)
 * [Getting Started](Getting Started)
-* [git Training](git Training)
+* [git_Training_Wiki](git Training)
